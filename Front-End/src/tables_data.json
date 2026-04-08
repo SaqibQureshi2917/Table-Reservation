@@ -1,0 +1,14 @@
+[
+  { "tableNumber": 1, "capacity": 2, "location": "Window Side", "description": "Perfect for couples with a city view.", "image": "https://images.pexels.com/photos/2290753/pexels-photo-2290753.jpeg", "status": "Available" },
+  { "tableNumber": 2, "capacity": 2, "location": "Garden", "description": "Fresh air and green surroundings.", "image": "https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg", "status": "Available" },
+  { "tableNumber": 3, "capacity": 4, "location": "Main Hall", "description": "Standard family table in the heart of the restaurant.", "image": "https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg", "status": "Available" },
+  { "tableNumber": 4, "capacity": 4, "location": "Main Hall", "description": "Cozy corner for a group of friends.", "image": "https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg", "status": "Available" },
+  { "tableNumber": 5, "capacity": 6, "location": "Terrace", "description": "Large table with a premium rooftop feel.", "image": "https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg", "status": "Available" },
+  { "tableNumber": 6, "capacity": 6, "location": "VIP Lounge", "description": "Private area for business meetings or parties.", "image": "https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg", "status": "Available" },
+  { "tableNumber": 7, "capacity": 2, "location": "Corner", "description": "Quiet and secluded spot for dinner.", "image": "https://images.pexels.com/photos/3184183/pexels-photo-3184183.jpeg", "status": "Available" },
+  { "tableNumber": 8, "capacity": 4, "location": "Window Side", "description": "Great lighting and comfortable seating.", "image": "https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg", "status": "Available" },
+  { "tableNumber": 9, "capacity": 8, "location": "Family Hall", "description": "Extra large table for big family gatherings.", "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg", "status": "Available" },
+  { "tableNumber": 10, "capacity": 2, "location": "Bar Side", "description": "High chairs and a lively atmosphere.", "image": "https://images.pexels.com/photos/1055058/pexels-photo-1055058.jpeg", "status": "Available" },
+  { "tableNumber": 11, "capacity": 4, "location": "Garden", "description": "Evening vibe with beautiful outdoor lighting.", "image": "https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg", "status": "Available" },
+  { "tableNumber": 12, "capacity": 4, "location": "Terrace", "description": "Sunset view from the top floor.", "image": "https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg", "status": "Available" }
+]
